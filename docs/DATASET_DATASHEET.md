@@ -1,7 +1,7 @@
 # Datasheet for the BBO Capstone Dataset
 
 **Dataset name:** Eight-Function Black-Box Optimisation (BBO) Observation and Query History  
-**Datasheet version:** 1.0 · **Snapshot date:** 9 December 2026  
+**Datasheet version:** 1.1 · **Snapshot date:** 9 December 2026  
 **Coverage:** Initial data plus actual results through **Round 9**; **Round 10 proposals are not observations**  
 **Creator and maintainer:** Vivek Anand (student researcher; GitHub: `vivek-v-anand`)  
 **Status:** Research/educational dataset; not independently licensed for unrestricted reuse
@@ -80,11 +80,11 @@ The eight functions have **different output scales and can be negative**. It is 
 
 ## 6. Distribution, access and terms
 
-**Working project location:** The complete dataset is maintained privately inside `BBO_Challenge` under `data/initial`, `data/history.json`, round evidence and derived tables. **Intended public project repository:** https://github.com/vivek-v-anand/bbocapstone (provided by the author; actual publication and public visibility not independently verified as of this snapshot). The public-ready package includes documentation and selected aggregate results but excludes the original course arrays and raw history until rights are clarified. A publicly visible README or datasheet does not imply that the full dataset is openly downloadable.
+**Working project location:** The complete dataset is maintained privately inside `BBO_Challenge` under `data/initial`, `data/history.json`, round evidence and derived tables. **Public documentation repository:** https://github.com/vivek-v-anand/bbocapstone (published and verified following the observation cutoff). The public-ready package includes documentation and selected aggregate results but excludes the original course arrays and raw history until rights are clarified. A publicly visible README or datasheet does not imply that the full dataset is openly downloadable.
 
 **Rights and licensing:** The starter `.npy` files originated from course materials. **No explicit permission or licence permitting unrestricted public redistribution has been verified.** Do not attach an invented open-data licence to those materials. A public-facing repository can publish this datasheet, model card, methodology and code while directing authorised students to retrieve original starter files through their course access. Whether to publish raw course-provided observations or course portal outputs should be checked against applicable course terms before doing so. The absence of a licence statement is **not** a statement that the materials are open source.
 
-Distribution is intended through the above GitHub repository following publication, with no fee for viewing the documentation. **No explicit open-source licence is assigned by this package** to materials whose rights have not been established; consult the eventual repository for the current licence or request permission where needed. Public availability does not automatically grant reuse or redistribution rights.
+Public documentation is distributed through the above GitHub repository, with no fee for viewing the documentation. **No explicit open-source licence is assigned by this package** to materials whose rights have not been established; consult the eventual repository for the current licence or request permission where needed. Public availability does not automatically grant reuse or redistribution rights.
 
 The student author controls the original research notes, code changes and derived presentation artefacts subject to any underlying course/provider rights. No personal identifiers are required to interpret the numerical input/output pairs.
 
