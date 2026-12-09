@@ -1,0 +1,22 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep course-provided arrays and privately retained portal history out of public commits.
+data/initial/
+data/readable/
+data/history.json
+data/history_archive/
+rounds/**/evidence/
+rounds/**/training_data.json
+rounds/**/proposal.json
+**/initial_inputs.npy
+**/initial_outputs.npy
