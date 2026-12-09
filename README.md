@@ -38,6 +38,17 @@ The output scales differ: raw results must not be added across functions, and be
 
 The optimisation uses independent Matérn GPs, function-specific regularisation and exploration weights, global Sobol candidate search and local sampling around promising observations. Kernel assumptions, sparse high-dimensional coverage, adaptive selection bias and prospective prediction errors are documented in the model card.
 
+## Published code and notebooks
+
+A selection of the core Python/Jupyter research notebooks is available for review. Saved execution outputs have been removed from this public release:
+
+- [01 — Data exploration](notebooks/01_Data_Exploration.ipynb)
+- [02 — Hybrid Bayesian optimisation](notebooks/02_Hybrid_Bayesian_Optimisation.ipynb)
+- [03 — Weekly results and review](notebooks/03_Weekly_Results_and_Review.ipynb)
+- [12 — Transparency and Round 10 review](notebooks/12_Transparency_and_Round_10_Review.ipynb)
+
+The [Python package requirements](requirements.txt) and [project configuration](project_config.json) are also included. The notebooks refer to a local working project's helper module and authorised raw datasets, which are not included in this public release. They should be read as documented source examples, **not as immediately executable standalone notebooks**.
+
 ## Data availability and responsible release
 
 The original course starter arrays, raw portal histories and some original working material are **not included in this public documentation release** because unrestricted permission to redistribute the course-provided files has not been verified. Reproduction of the full numeric workflow requires the authorised starter data and actual evaluator outputs. This public repository shares the required documentation and research decision record, **not a complete executable copy of the private working archive**. See [public-release notice](PUBLIC_PACKAGE_NOTICE.md) and the [datasheet](docs/DATASET_DATASHEET.md).
