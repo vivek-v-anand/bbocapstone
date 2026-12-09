@@ -1,8 +1,8 @@
 # Public repository: data access and redistribution notice
 
-This repository contains the Module 21 datasheet, model card, research methodology and Round 10 decision record.
+This repository contains the Module 21 datasheet, model card, selected research notebooks, project methodology and aggregate experimental results. Individual weekly query strings and discussion submissions remain in the private research archive.
 
-**Data cutoff:** Nine completed rounds, with 247 actual observations (175 starter observations and 72 portal returns). Round 10 queries are proposed; their results have not yet been observed.
+**Data cutoff:** Nine completed rounds, with 247 actual observations (175 starter observations and 72 portal returns). Unevaluated future proposals are excluded from these observed totals.
 
 The original `.npy` starter datasets were provided through a course platform. Public redistribution rights for those files have **not been verified**, so they are not included here. The raw evaluator output history and some supporting notebook artifacts likewise remain in the author's private working archive.
 
