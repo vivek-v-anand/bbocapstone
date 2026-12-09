@@ -167,9 +167,9 @@ overconfident surrogate uncertainty in poorly observed regions.
 
 The numerical dependencies match the pinned versions; this run used Python
 3.12.16. Historical numerical decisions and their original runtime records are
-preserved. The [chart gallery](figures/README.md),
-[decision log](tables/decision_log.csv) and
-[transparency audit](tables/transparency_audit.json) provide supporting evidence.
+preserved. The chart gallery (private working archive),
+decision log (private working archive) and
+transparency audit (private working archive) provide supporting evidence.
 
 ## Part 2 — discussion reflection
 
