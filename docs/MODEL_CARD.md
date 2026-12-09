@@ -1,7 +1,7 @@
 # Model Card: Hybrid GP-UCB for Eight-Function Black-Box Optimisation
 
 **Approach:** Hybrid Gaussian Process–Upper Confidence Bound (GP-UCB)  
-**Model-card version:** 1.0 · **Dataset cutoff:** Results through **Round 9**, 8 December 2026  
+**Model-card version:** 1.1 · **Dataset cutoff:** Results through **Round 9**, 8 December 2026  
 **Implementation status:** Nine rounds evaluated; **Round 10 is only proposed**  
 **Developer and maintainer:** Vivek Anand (student researcher; GitHub: `vivek-v-anand`)  
 **Codebase:** Python / NumPy / SciPy / scikit-learn with notebook-based research records
@@ -22,7 +22,7 @@ Here, \(\mu\) is the predicted mean, \(\sigma\) the GP conditional predictive st
 
 ### Version / maturity
 
-Version 1.0 documents the **Round 10 proposal configuration**, refitted on the **247 actually observed pairs** from Rounds 0–9. The proposed Round 10 input vectors are saved in `rounds/round_10/submission_strings.txt`; their outcomes remain **unknown**. The policy has evolved across rounds and is **not frozen or independently benchmarked as a production model**.
+Version 1.1 describes the latest documented GP-UCB configuration, fitted to the **247 actually observed pairs** through Round 9. The later candidate proposals have not been evaluated at this data cutoff. Exact individual submission strings and weekly discussion materials remain in the private research archive rather than in this public documentation repository. The policy has evolved across rounds and is **not frozen or independently benchmarked as a production model**.
 
 ## 2. Intended use and exclusions
 
@@ -117,7 +117,7 @@ Mitigations include immutable observed-history files, pre-submission proposal sn
 
 ## 8. Distribution, licensing and access
 
-**Intended project repository:** https://github.com/vivek-v-anand/bbocapstone, as supplied by the author. **Public visibility and live publication have not been independently confirmed** at the model-card cutoff. The publication-ready package includes the source code, notebooks with outputs cleared, model card, datasheet, selected derived results, and run instructions; private original course datasets and raw portal results require authorised access and are not part of this public-ready snapshot. Model weights are **refitted each round**; there is no separately distributed, immutable trained-model binary. The project does **not assert a blanket permissive licence** for course material or an unspecified licence for the code. Verify rights and repository licence before reuse.
+**Public documentation repository:** https://github.com/vivek-v-anand/bbocapstone. Public accessibility and the documentation files were verified after this model-card data cutoff. The public repository includes selected source notebooks with their execution outputs cleared, the model card, datasheet, aggregate outcomes and environment information. The private course-supplied starter dataset, raw portal results and shared local helper modules are not redistributed. Model weights are **refitted each round**; there is no separately distributed, immutable trained-model binary. The project does **not assert a blanket permissive licence** for course material or an unspecified licence for the code. Verify rights and repository licence before reuse.
 
 **Contacts and feedback:** Issues or contributions may be raised through the above repository once it is public. The author maintains the project history and documentation.
 
@@ -130,4 +130,4 @@ This card answers the requested overview, intended use, ten-round history, metri
 - Mitchell et al. (2019), [Model Cards for Model Reporting](https://research.google/pubs/model-cards-for-model-reporting/).
 - Srinivas et al., [Gaussian Process Optimization in the Bandit Setting](https://arxiv.org/abs/0912.3995).
 - Frazier, [A Tutorial on Bayesian Optimization](https://arxiv.org/abs/1807.02811).
-- [Dataset datasheet](DATASET_DATASHEET.md); [Round 10 analysis](../rounds/round_10/analysis_and_submission.md); Transparency notes (retained in private project archive).
+- [Dataset datasheet](DATASET_DATASHEET.md); [project README](../README.md); more detailed numerical decision records and transparency notes are retained in the private research archive.
