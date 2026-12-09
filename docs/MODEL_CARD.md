@@ -89,7 +89,7 @@ The evolution does not constitute controlled causal evidence that each change ca
 
 \* Selected GP model diagnostics as recorded in the Round 10 analysis. **F1's GP is not used for selection**. The eight outputs have different numerical units and signs; **percentage improvements from near-zero or negative initial values can be misleading**. No true global maxima are known.
 
-![Best actual scores by completed round](../assets/best_observed_round9.png)
+*The best-observed scores are tabulated above. The original chart is retained in the private project archive.*
 
 *Best-so-far on actual evaluations only. Round 0 is the starter sample; Round 10 proposals have no returned scores.*
 
@@ -130,4 +130,4 @@ This card answers the requested overview, intended use, ten-round history, metri
 - Mitchell et al. (2019), [Model Cards for Model Reporting](https://research.google/pubs/model-cards-for-model-reporting/).
 - Srinivas et al., [Gaussian Process Optimization in the Bandit Setting](https://arxiv.org/abs/0912.3995).
 - Frazier, [A Tutorial on Bayesian Optimization](https://arxiv.org/abs/1807.02811).
-- [Dataset datasheet](DATASET_DATASHEET.md); [Round 10 analysis](../rounds/round_10/analysis_and_submission.md); [Transparency notes](transparency_and_interpretability.md).
+- [Dataset datasheet](DATASET_DATASHEET.md); [Round 10 analysis](../rounds/round_10/analysis_and_submission.md); Transparency notes (retained in private project archive).
