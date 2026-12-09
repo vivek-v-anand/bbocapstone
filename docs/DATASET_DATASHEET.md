@@ -103,4 +103,4 @@ The project author is responsible for appending and checking future portal resul
 
 - Gebru et al. (2021), [Datasheets for Datasets](https://www.microsoft.com/en-us/research/publication/datasheets-for-datasets/).
 - [Model Card — BBO GP-UCB Optimisation](MODEL_CARD.md).
-- [Research methodology](method.md); [transparency and interpretability](transparency_and_interpretability.md); [data dictionary](data_dictionary.md).
+- Research methodology, transparency notes, and data dictionaries are retained in the private working archive; see the [public README](../README.md) for a summary.
